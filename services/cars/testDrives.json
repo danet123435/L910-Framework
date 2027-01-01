@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "carId": 1,
+    "customerName": "Иванов Алексей",
+    "customerPhone": "+7 912 345-67-89",
+    "scheduledAt": "2025-02-10T10:30:00.000Z",
+    "durationMinutes": 30,
+    "isCompleted": true,
+    "checklist": ["документы проверены", "маршрут согласован"]
+  },
+  {
+    "id": 2,
+    "carId": 1,
+    "customerName": "Петрова Мария",
+    "customerPhone": "+7 912 555-11-22",
+    "scheduledAt": "2025-02-12T14:00:00.000Z",
+    "durationMinutes": 45,
+    "isCompleted": false,
+    "checklist": ["документы проверены"]
+  },
+  {
+    "id": 3,
+    "carId": 3,
+    "customerName": "Сидоров Павел",
+    "customerPhone": "+7 903 777-45-12",
+    "scheduledAt": "2025-02-14T09:00:00.000Z",
+    "durationMinutes": 60,
+    "isCompleted": true,
+    "checklist": ["документы проверены", "страховка оформлена"]
+  },
+  {
+    "id": 4,
+    "carId": 5,
+    "customerName": "Кузнецова Ольга",
+    "customerPhone": "+7 921 222-33-44",
+    "scheduledAt": "2025-02-17T16:30:00.000Z",
+    "durationMinutes": 30,
+    "isCompleted": false,
+    "checklist": []
+  }
+]
