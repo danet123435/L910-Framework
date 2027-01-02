@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "productId": 3,
+    "customerName": "Соколов Игорь",
+    "customerPhone": "+7 916 123-45-67",
+    "quantity": 1,
+    "totalPrice": 3990,
+    "isPaid": true,
+    "createdAt": "2025-02-03T15:20:00.000Z",
+    "extras": [
+      "подарочная упаковка"
+    ]
+  },
+  {
+    "id": 2,
+    "productId": 2,
+    "customerName": "Белова Наталья",
+    "customerPhone": "+7 926 555-33-11",
+    "quantity": 6,
+    "totalPrice": 2700,
+    "isPaid": false,
+    "createdAt": "2025-02-05T11:10:00.000Z",
+    "extras": []
+  },
+  {
+    "id": 3,
+    "productId": 4,
+    "customerName": "Козлов Андрей",
+    "customerPhone": "+7 903 888-22-44",
+    "quantity": 2,
+    "totalPrice": 1780,
+    "isPaid": true,
+    "createdAt": "2025-02-07T18:45:00.000Z",
+    "extras": [
+      "подарочная упаковка",
+      "открытка"
+    ]
+  },
+  {
+    "id": 4,
+    "productId": 1,
+    "customerName": "Лебедева Марина",
+    "customerPhone": "+7 921 444-55-66",
+    "quantity": 1,
+    "totalPrice": 89990,
+    "isPaid": false,
+    "createdAt": "2025-02-09T12:30:00.000Z",
+    "extras": [
+      "подарочная упаковка"
+    ]
+  }
+]
