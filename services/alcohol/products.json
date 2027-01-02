@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Château Margaux 2015",
+    "brand": "Château Margaux",
+    "category": "Вино",
+    "strength": 13.5,
+    "volumeMl": 750,
+    "price": 89990,
+    "isAvailable": false,
+    "countries": [
+      "Франция"
+    ],
+    "addedAt": "2024-11-05"
+  },
+  {
+    "id": 2,
+    "name": "Guinness Draught",
+    "brand": "Guinness",
+    "category": "Пиво",
+    "strength": 4.2,
+    "volumeMl": 500,
+    "price": 450,
+    "isAvailable": true,
+    "countries": [
+      "Ирландия"
+    ],
+    "addedAt": "2024-11-12"
+  },
+  {
+    "id": 3,
+    "name": "Jack Daniel's Old No. 7",
+    "brand": "Jack Daniel's",
+    "category": "Виски",
+    "strength": 40,
+    "volumeMl": 700,
+    "price": 3990,
+    "isAvailable": true,
+    "countries": [
+      "США"
+    ],
+    "addedAt": "2024-12-01"
+  },
+  {
+    "id": 4,
+    "name": "Абрау-Дюрсо Брют",
+    "brand": "Абрау-Дюрсо",
+    "category": "Игристое",
+    "strength": 11.5,
+    "volumeMl": 750,
+    "price": 890,
+    "isAvailable": true,
+    "countries": [
+      "Россия"
+    ],
+    "addedAt": "2025-01-10"
+  },
+  {
+    "id": 5,
+    "name": "Хортиця Платинум",
+    "brand": "Хортиця",
+    "category": "Водка",
+    "strength": 40,
+    "volumeMl": 500,
+    "price": 620,
+    "isAvailable": true,
+    "countries": [
+      "Украина"
+    ],
+    "addedAt": "2025-01-22"
+  }
+]
